@@ -9,7 +9,11 @@ Fonctions LL à utiliser (je pense)
 `LL_RCC_ForceBackupDomainReset`  
 `LL_RCC_ReleaseBackupDomainReset`  
 `LL_RCC_LSE_Enable`  
-`LL_RCC_LSE_IsReady`   
+`LL_RCC_LSE_IsReady`  
+`LL_RTC_EnableWriteProtection`  
+`LL_RTC_DisableWriteProtection`  
+`LL_RTC_SetAsynchPrescaler`  
+`LL_RTC_SetSynchPrescaler`     
 
 
 
